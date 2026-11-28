@@ -1,0 +1,32 @@
+<svg width="640" height="336" viewBox="0 0 640 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal animado: whoami, formação, projetos e foco de Valdir Neto">
+  <defs>
+    <clipPath id="janela"><rect width="640" height="336" rx="14"/></clipPath>
+    <clipPath id="c0"><rect x="195.0" y="54" height="26" width="0"><animate attributeName="width" values="0;9;18;27;36;45;54;54" keyTimes="0;0.0577;0.0642;0.0708;0.0773;0.0838;0.0904;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath><clipPath id="c2"><rect x="195.0" y="106" height="26" width="0"><animate attributeName="width" values="0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;144" keyTimes="0;0.1815;0.1881;0.1946;0.2012;0.2077;0.2142;0.2208;0.2273;0.2338;0.2404;0.2469;0.2535;0.2600;0.2665;0.2731;0.2796;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath><clipPath id="c4"><rect x="195.0" y="158" height="26" width="0"><animate attributeName="width" values="0;9;18;27;36;45;54;63;72;81;90;99;108;108" keyTimes="0;0.3708;0.3773;0.3838;0.3904;0.3969;0.4035;0.4100;0.4165;0.4231;0.4296;0.4362;0.4427;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath><clipPath id="c7"><rect x="195.0" y="236" height="26" width="0"><animate attributeName="width" values="0;9;18;27;36;45;54;63;72;81;90;90" keyTimes="0;0.5531;0.5596;0.5662;0.5727;0.5792;0.5858;0.5923;0.5988;0.6054;0.6119;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath>
+  </defs>
+  <g clip-path="url(#janela)">
+    <rect width="640" height="336" fill="#1a1b27"/>
+    <rect width="640" height="36" fill="#16161e"/>
+    <circle cx="22" cy="18" r="6" fill="#f7768e"/>
+    <circle cx="42" cy="18" r="6" fill="#e0af68"/>
+    <circle cx="62" cy="18" r="6" fill="#9ece6a"/>
+    <text x="320" y="23" fill="#565f89" font-family="'Fira Code','JetBrains Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="13" text-anchor="middle">valdir@ifmg-sje: ~</text>
+  </g>
+  <rect x="0.5" y="0.5" width="639" height="335" rx="14" fill="none" stroke="#2f334d"/>
+  <g font-family="'Fira Code','JetBrains Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="15">
+    <g opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.0308;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/><text x="24" y="72" textLength="162" lengthAdjust="spacingAndGlyphs"><tspan fill="#38bdae">valdir@ifmg-sje</tspan><tspan fill="#c0caf5">:</tspan><tspan fill="#70a5fd">~</tspan><tspan fill="#bf91f3">$</tspan></text></g>
+    <text x="195.0" y="72" fill="#c0caf5" clip-path="url(#c0)" textLength="54" lengthAdjust="spacingAndGlyphs">whoami</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.1200;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/><text x="24" y="98" fill="#c0caf5" textLength="99" lengthAdjust="spacingAndGlyphs">Valdir Neto</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.1546;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/><text x="24" y="124" textLength="162" lengthAdjust="spacingAndGlyphs"><tspan fill="#38bdae">valdir@ifmg-sje</tspan><tspan fill="#c0caf5">:</tspan><tspan fill="#70a5fd">~</tspan><tspan fill="#bf91f3">$</tspan></text></g>
+    <text x="195.0" y="124" fill="#c0caf5" clip-path="url(#c2)" textLength="144" lengthAdjust="spacingAndGlyphs">cat formacao.txt</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.3092;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/><text x="24" y="150" fill="#c0caf5" textLength="531" lengthAdjust="spacingAndGlyphs">Sistemas de Informação · IFMG - Campus São João Evangelista</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.3438;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/><text x="24" y="176" textLength="162" lengthAdjust="spacingAndGlyphs"><tspan fill="#38bdae">valdir@ifmg-sje</tspan><tspan fill="#c0caf5">:</tspan><tspan fill="#70a5fd">~</tspan><tspan fill="#bf91f3">$</tspan></text></g>
+    <text x="195.0" y="176" fill="#c0caf5" clip-path="url(#c4)" textLength="108" lengthAdjust="spacingAndGlyphs">ls projetos/</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.4723;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/><text x="24" y="202" fill="#bf91f3" textLength="207" lengthAdjust="spacingAndGlyphs">envase-iogurte-arduino/</text><text x="258" y="202" fill="#bf91f3" textLength="171" lengthAdjust="spacingAndGlyphs">monorepo-imagelite/</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.4915;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/><text x="24" y="228" fill="#bf91f3" textLength="108" lengthAdjust="spacingAndGlyphs">sorteiosapi/</text><text x="258" y="228" fill="#bf91f3" textLength="153" lengthAdjust="spacingAndGlyphs">Projeto-BuscaCEP/</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.5262;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/><text x="24" y="254" textLength="162" lengthAdjust="spacingAndGlyphs"><tspan fill="#38bdae">valdir@ifmg-sje</tspan><tspan fill="#c0caf5">:</tspan><tspan fill="#70a5fd">~</tspan><tspan fill="#bf91f3">$</tspan></text></g>
+    <text x="195.0" y="254" fill="#c0caf5" clip-path="url(#c7)" textLength="90" lengthAdjust="spacingAndGlyphs">echo $FOCO</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.6415;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/><text x="24" y="280" fill="#70a5fd" textLength="504" lengthAdjust="spacingAndGlyphs">Full-Stack · Automação · Robótica · Pesquisa Operacional</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.6762;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/><text x="24" y="306" textLength="162" lengthAdjust="spacingAndGlyphs"><tspan fill="#38bdae">valdir@ifmg-sje</tspan><tspan fill="#c0caf5">:</tspan><tspan fill="#70a5fd">~</tspan><tspan fill="#bf91f3">$</tspan></text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;0.6762;1" dur="13.0s" repeatCount="indefinite" calcMode="discrete"/><rect x="195.0" y="292" width="9" height="18" fill="#c0caf5"><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1s" repeatCount="indefinite" calcMode="discrete"/></rect></g>
+  </g>
+</svg>
